@@ -140,3 +140,27 @@
     color: #353535;
     font-family: "open sans";
 }
+
+.client {
+    margin: 20px 0 60px;
+    text-align: center;
+}
+
+.client a{
+    color:white;
+    background-color: #284b63;
+    text-decoration: none;
+    font-family: "montserrat";
+    padding: 20px;
+    font-size: 30px;
+    margin: 20px auto;
+    border-radius: 20px;
+    transition: .4s ease;
+}
+
+.client a:hover{
+    transition: .4s ease;
+    transform: scale(1.1);
+    box-shadow: 3px 3px 5px black;
+    background-color: #5ebec4;
+}
